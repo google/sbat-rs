@@ -122,7 +122,7 @@ fn sbat_level_section_to_table_string(
         .zip_longest(latest.revoked_components())
     {
         let mut record = vec![];
-        for comp in [row.clone().left(), row.right()] {
+        for comp in [row.left(), row.right()] {
             if let Some(comp) = comp {
                 record.push(comp.name.to_string());
                 record.push(comp.generation.to_string());
